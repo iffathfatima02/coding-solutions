@@ -45,9 +45,9 @@ Output: [[1,2],[3,4]]
 ## Solution
 
 **Language:** C  
-**Runtime:** 0 ms  
-**Memory:** 8.4 MB  
-**Submitted:** 2026-11-30T09:27:49.985Z  
+**Runtime:** 1 ms (beats 21.53%)  
+**Memory:** 15.7 MB (beats 85.89%)  
+**Submitted:** 2026-11-30T09:27:54.070Z  
 
 ```c
 #include <stdlib.h>
